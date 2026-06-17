@@ -1,0 +1,40 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: quiz6
+Observations:  20
+Variables:     3
+
+Variables (in alphabetical order):
+
+  #  Variable        Type    Len  Format       Label
+---  --------------  ----  -----  -----------  -----
+  1  EncPatWID        Num      8               
+  2  EncStartDtm      Num      8  DATETIME20.  
+  3  EncVisitTypeCd  Char      5               
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                            Cumulative    Cumulative
+EncVisitTypeCd    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+AMBU                      5     27.78            5        27.78
+EMERG                     8     44.44           13        72.22
+INPT                      5     27.78           18       100.00
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+inpt    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0               7     63.64            7        63.64
+1               4     36.36           11       100.00
+
+                                       Cumulative    Cumulative
+inptcount    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                    7     63.64            7        63.64
+1                    3     27.27           10        90.91
+2                    1      9.09           11       100.00

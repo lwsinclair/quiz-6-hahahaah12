@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_inpatient_flag_freq",
+  "source_file": "Han_arum - quiz 6.sas",
+  "source_blob_sha": "a7d309d5335a77d4d0269ee3fd32cbf2c462b18f",
+  "source_commit": "f837e30b2d0ecbbfb8edd7145aa58222b07d3e89",
+  "tier": "real_data",
+  "notes": "Quiz 6 Question A: derives a 1-row-per-patient inpatient flag from the nencounter table using a 2003 date filter (year(datepart())), by-group first./last./retain/output flagging, then PROC FREQ on the flag and count. Real class data (libname clasdat on a course disk) replaced with a 20-row shape-compatible WORK sample."
+}

@@ -1,0 +1,29 @@
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+emerg    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+0                4     36.36            4        36.36
+1                7     63.64           11       100.00
+
+                                        Cumulative    Cumulative
+emergcount    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     4     36.36            4        36.36
+1                     6     54.55           10        90.91
+2                     1      9.09           11       100.00
+
+  Obs  EncPatWID  inpt  inptcount  emerg  emergcount
+-----  ---------  ----  ---------  -----  ----------
+    1        101     1          1      1           1
+    2        102     0          0      1           2
+    3        103     1          1      0           0
+    4        104     0          0      0           0
+    5        105     1          1      1           1
+    6        106     0          0      0           0
+    7        107     0          0      1           1
+    8        108     0          0      1           1
+    9        110     1          2      1           1
+   10        111     0          0      0           0
+   11        112     0          0      1           1
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_emerg_flag_merge",
+  "source_file": "Han_arum - quiz 6.sas",
+  "source_blob_sha": "a7d309d5335a77d4d0269ee3fd32cbf2c462b18f",
+  "source_commit": "f837e30b2d0ecbbfb8edd7145aa58222b07d3e89",
+  "tier": "real_data",
+  "notes": "Quiz 6 emergency flagging plus the dataset-linking step: builds inpatient and emergency 1-row-per-patient flat files, runs PROC FREQ on the emergency flag/count, then MERGEs the two by EncPatWID keeping only patients present in the inpatient file (in=a subset). Same WORK sample substitution for clasdat.nencounter."
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T21:40:32Z",
+  "_captured_run_id": "r_019ed78608f670a094c326a882d04617",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote quiz_2003 (18 rows, 3 columns).",
+    "NOTE: PROC CONTENTS completed: 20 observations, 3 variables",
+    "NOTE: Wrote quiz_2003_flat_inpt"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

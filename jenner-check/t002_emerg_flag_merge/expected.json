@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T21:40:32Z",
+  "_captured_run_id": "r_019ed7865de176f1899ed6c43ca26962",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote quiz_2003_flat_inpt",
+    "NOTE: Wrote q2003_emerg_flat",
+    "NOTE: Wrote link"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

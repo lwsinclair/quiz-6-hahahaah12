@@ -1,0 +1,54 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option FORMCHAR changed to |----|+|---+=|-/\<>*.
+NOTE: DATA nencounter
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote nencounter (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA quiz6
+
+
+NOTE: Read 20 rows from nencounter.
+NOTE: Wrote quiz6 (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=quiz6
+
+NOTE: PROC CONTENTS completed: 20 observations, 3 variables
+NOTE: DATA quiz_2003
+
+
+NOTE: Read 20 rows from quiz6.
+NOTE: Wrote quiz_2003 (18 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_encvisittypecd.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=quiz_2003
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 18 rows from quiz_2003.
+NOTE: Wrote quiz_2003 (18 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA quiz_2003_flat_inpt
+
+
+NOTE: Read 18 rows from quiz_2003.
+NOTE: Wrote quiz_2003_flat_inpt (11 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_inpt.spec.json
+NOTE: ODS plot written: freq_inptcount.spec.json
+NOTE: PROC FREQ statement used.
